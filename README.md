@@ -2,7 +2,7 @@ Hey there! 👋 I'm Somenath
 
 🎓 Computer Science Engineering Student (AI & ML)
 
-💻 Passionate about Artificial Intelligence and Machine Learning,and web designing 
+💻 Passionate about Artificial Intelligence and Machine Learning,and Web designing 
 
 🚀 Currently Learning
 
